@@ -22,5 +22,18 @@ void ex_0014_CurrencyConverter(void)
   // print with printf("%s", negative_amount_message);
   const char *negative_amount_message = "The input amount is negative!!\n";
 
-  // TODO: read an amount and a currency, validate them, then convert to Swiss francs
+  const double WON2CHF = 0.0070;
+  const double USD2CHF = 0.99;
+  const double YEN2CHF = 0.0067;
+  const double POUND2CHF = 1.13;
+
+  double amount;
+  char currency;
+  bool done = false;
+
+  while(!done){
+    printf("%s", input_message);
+
+    int ret = scanf(" %lg %c", &amount, &currency);
+  }
 }
